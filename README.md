@@ -4,7 +4,7 @@
 
 Learning-augmented optimization · Structured reasoning · Reliable local-first systems
 
-[Portfolio](https://thundercok.github.io) · [GitHub](https://github.com/Thundercok) · Python · Rust · C++ · Swift · TypeScript
+[Portfolio](https://thundercok.github.io) · [GitHub](https://github.com/Thundercok) · Python · C++ · Swift · TypeScript
 
 ---
 

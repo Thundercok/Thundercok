@@ -1,32 +1,26 @@
 # Huy Huỳnh
 
-**Computer Science · Applied AI & Research Engineering**
+Computer Science undergraduate at Ton Duc Thang University.
 
-Learning-augmented optimization · Structured reasoning · Reliable local-first systems
+I work on optimization, model evaluation, and local-first software. Some repositories are longer-running research projects; others are experiments and practical builds.
 
-[Portfolio](https://thundercok.github.io) · [GitHub](https://github.com/Thundercok) · Python · C++ · Swift · TypeScript
+[Portfolio](https://thundercok.github.io) · [GitHub](https://github.com/Thundercok)
 
----
-
-## Selected research
+## Research and evaluation
 
 **[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)**  
-Fine-tuning Qwen3-8B with MLX on Apple Silicon, then using step-level counterfactual interventions to test whether intermediate reasoning steps causally affect final predictions. Includes pre-registered analyses and raw outputs.
+Fine-tuning Qwen3-8B with MLX on Apple Silicon and testing whether intermediate reasoning steps causally affect final predictions. Includes counterfactual interventions, pre-registered analyses, and raw outputs.
+
+**[VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)** · *Manuscript under review*  
+A hybrid framework combining Dueling DDQN, Adaptive Large Neighborhood Search, graph-based guidance, and MILP set partitioning for the Vehicle Routing Problem with Time Windows. Evaluated on Solomon and Homberger benchmarks, with experimental protocols and reproducibility artifacts.
 
 **[Bounded Reasoning Harness](https://github.com/Thundercok/bounded-reasoning-harness)**  
-Controlled evaluation of small coding agents under fixed reasoning, tool-call, and runtime budgets, with deterministic verification before patch submission.
+A controlled evaluation setup for small coding agents under fixed reasoning, tool-call, and runtime budgets, using deterministic verification.
 
-## Completed research
-
-**[VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)** · *Research completed | Manuscript under review*  
-Developed a hybrid optimization framework combining Dueling DDQN, Adaptive Large Neighborhood Search, graph-based guidance, and MILP set partitioning for the Vehicle Routing Problem with Time Windows. Evaluated on Solomon and Homberger benchmarks, with documented experimental protocols, statistical analyses, and reproducibility artifacts.
-
-The research and implementation are complete. The manuscript is currently under review.
-
-## Reliable local-first systems
+## Systems
 
 **[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)**  
-On-device PDF and OCR processing for administrative documents. Estimates field-level uncertainty, checks evidence, and abstains rather than silently guessing.
+On-device PDF and OCR processing for administrative documents, with field-level uncertainty estimates, evidence checks, and abstention when information is unclear.
 
 **[Deterministic Local Assistant](https://github.com/Thundercok/deterministic-local-assistant)**  
 A local-first macOS assistant with hybrid search, on-device document intelligence, a desktop interface, headless CLI, and optional MCP integration.
@@ -36,13 +30,11 @@ GestureFlow: hands-free macOS interaction using Apple Vision hand tracking and d
 
 ## Other projects
 
-- **[Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** — browser-based computer vision and color science for skin-tone analysis and cosmetic shade matching.
-- **[Zero-Form Scheduling](https://github.com/Thundercok/zero-form-scheduling)** — deterministic group timetable composition, conflict detection, and iCalendar synchronization.
+- **[Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** — browser-based computer vision and color science for cosmetic shade matching.
+- **[Zero-Form Scheduling](https://github.com/Thundercok/zero-form-scheduling)** — group timetable composition, conflict detection, and iCalendar synchronization.
 - **[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)** — an exploratory exercise in deterministic grounding over formal symbolic systems.
-- **[Kirkification OMDP](https://github.com/Thundercok/kirkification-omdp)** — exploratory study of meme-distorted face data and latent diffusion; not yet validated.
+- **[Kirkification OMDP](https://github.com/Thundercok/kirkification-omdp)** — an exploratory study of meme-distorted face data and latent diffusion; not yet validated.
 
----
-
-CS undergraduate at **Ton Duc Thang University**. Interested in research engineering, intelligent systems, and optimization.
+Interested in research engineering, intelligent systems, and optimization.
 
 [Portfolio and contact](https://thundercok.github.io)

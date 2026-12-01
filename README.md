@@ -11,6 +11,16 @@ I work on optimization, model evaluation, and local-first software. My projects 
 **[VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)** · *Development complete · Manuscript under review*  
 A hybrid framework combining Dueling DDQN, Adaptive Large Neighborhood Search, graph-based guidance, and MILP set partitioning for the Vehicle Routing Problem with Time Windows. Evaluated on Solomon and Homberger benchmarks, with experimental protocols and reproducibility artifacts.
 
+
+
+**[Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)**  · *Development complete · I just have no intent on continuing this*  
+Browser-based computer vision and color science for cosmetic shade matching.
+
+
+**[Multimodal Intent Inference](https://github.com/Thundercok/multimodal-intent-inference)**  · *Development complete · I just have no intent on continuing this*  
+GestureFlow: hands-free macOS interaction using Apple Vision hand tracking and deterministic gesture arbitration, with experimental desktop-context fusion.
+
+
 ## In Progress
 
 
@@ -31,12 +41,6 @@ A local-first macOS assistant with hybrid search, on-device document intelligenc
 Group timetable composition, conflict detection, and iCalendar synchronization.
 
 ## Backlog
-
-**[Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)**  
-Browser-based computer vision and color science for cosmetic shade matching.
-
-**[Multimodal Intent Inference](https://github.com/Thundercok/multimodal-intent-inference)**  
-GestureFlow: hands-free macOS interaction using Apple Vision hand tracking and deterministic gesture arbitration, with experimental desktop-context fusion.
 
 **[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)**  
 An exploratory exercise in deterministic grounding over formal symbolic systems.

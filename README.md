@@ -34,12 +34,6 @@ A controlled evaluation setup for small coding agents under fixed reasoning, too
 **[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)**  
 On-device PDF and OCR processing for administrative documents, with field-level uncertainty estimates, evidence checks, and abstention when information is unclear.
 
-**[Deterministic Local Assistant](https://github.com/Thundercok/deterministic-local-assistant)**  
-A local-first macOS assistant with hybrid search, on-device document intelligence, a desktop interface, headless CLI, and optional MCP integration.
-
-**[Zero-Form Scheduling](https://github.com/Thundercok/zero-form-scheduling)**  
-Group timetable composition, conflict detection, and iCalendar synchronization.
-
 ## Backlog
 
 **[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)**  
@@ -47,6 +41,13 @@ An exploratory exercise in deterministic grounding over formal symbolic systems.
 
 **[Kirkification OMDP](https://github.com/Thundercok/kirkification-omdp)**  
 An exploratory study of meme-distorted face data and latent diffusion; not yet validated.
+
+**[Zero-Form Scheduling](https://github.com/Thundercok/zero-form-scheduling)**  
+Group timetable composition, conflict detection, and iCalendar synchronization.
+
+**[Deterministic Local Assistant](https://github.com/Thundercok/deterministic-local-assistant)**  
+A local-first macOS assistant with hybrid search, on-device document intelligence, a desktop interface, headless CLI, and optional MCP integration.
+
 
 ---
 

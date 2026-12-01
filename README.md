@@ -11,10 +11,12 @@ I work on optimization, model evaluation, and local-first software. My projects 
 **[VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)** · *Development complete · Manuscript under review*  
 A hybrid framework combining Dueling DDQN, Adaptive Large Neighborhood Search, graph-based guidance, and MILP set partitioning for the Vehicle Routing Problem with Time Windows. Evaluated on Solomon and Homberger benchmarks, with experimental protocols and reproducibility artifacts.
 
-**[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)** · *Development complete · Exploring venues for future submission*  
+## In Progress
+
+
+**[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)** · *Main focus · Exploring venues for future submission*  
 Fine-tuning Qwen3-8B with MLX on Apple Silicon and testing whether intermediate reasoning steps causally affect final predictions. Includes counterfactual interventions, pre-registered analyses, and raw outputs.
 
-## In Progress
 
 **[Bounded Reasoning Harness](https://github.com/Thundercok/bounded-reasoning-harness)**  
 A controlled evaluation setup for small coding agents under fixed reasoning, tool-call, and runtime budgets, using deterministic verification.

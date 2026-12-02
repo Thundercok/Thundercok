@@ -14,7 +14,7 @@ My current research spans structured reasoning in language models, reinforcement
 
 ## Research & Engineering
 
-**[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)** · *Journal manuscript submitted ·
+**[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)** · *Development halted · Manuscript under review*
 
 Studies whether language models causally use the intermediate steps they generate. Includes counterfactual interventions, controlled fine-tuning experiments, preregistered analyses, and reproducibility audits. 
 

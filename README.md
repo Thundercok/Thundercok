@@ -8,9 +8,9 @@ I build research-oriented software across machine learning, reasoning systems, o
 
 ## Research & Engineering
 
-**[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)** · *Paper complete · Submission preparation*
+**[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)** · *Journal manuscript submitted · EACL paper frozen*
 
-Studies whether language models causally use the intermediate steps they generate. Includes counterfactual interventions, controlled fine-tuning experiments, preregistered analyses, and reproducibility audits. The EACL 2027 SRW paper is frozen; submission remains.
+Studies whether language models causally use the intermediate steps they generate. Includes counterfactual interventions, controlled fine-tuning experiments, preregistered analyses, and reproducibility audits. A separate manuscript, “Trace-Source Mismatch Drives Dose-Dependent Erosion of Step Dependence Under Reasoning SFT,” was submitted to *Knowledge-Based Systems* on 2026-12-02 (Manuscript **KNOSYS-D-26-29995**; editorial handling assigned). The EACL 2027 SRW paper remains a separate, frozen conference manuscript.
 
 **[VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)** · *Development complete · Manuscript under review*
 

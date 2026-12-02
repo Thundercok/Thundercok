@@ -2,55 +2,51 @@
 
 Computer Science undergraduate at Ton Duc Thang University.
 
-I work on optimization, model evaluation, and local-first software. My projects are organized by development status: completed work is frozen unless a substantial issue or new finding warrants reopening it; active projects are under development; backlog projects are intentionally paused.
+I build research-oriented software across machine learning, reasoning systems, optimization, and local-first applications. I care about measurable results, reproducible experiments, deterministic verification, and clear boundaries between what a system demonstrates and what remains a hypothesis.
 
 [Portfolio](https://thundercok.github.io) · [GitHub](https://github.com/Thundercok)
 
-## Done
+## Research & Engineering
+
+**[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)** · *Paper complete · Submission preparation*
+
+Studies whether language models causally use the intermediate steps they generate. Includes counterfactual interventions, controlled fine-tuning experiments, preregistered analyses, and reproducibility audits. The EACL 2027 SRW paper is frozen; submission remains.
 
 **[VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)** · *Development complete · Manuscript under review*
 
-A hybrid framework combining Dueling DDQN, Adaptive Large Neighborhood Search, graph-based guidance, and MILP set partitioning for the Vehicle Routing Problem with Time Windows. Evaluated on Solomon and Homberger benchmarks, with experimental protocols and reproducibility artifacts.
+A hybrid Dueling DDQN and Adaptive Large Neighborhood Search solver for the Vehicle Routing Problem with Time Windows, with graph-based guidance and MILP set partitioning. Evaluated on Solomon and Homberger benchmarks with reproducibility artifacts.
 
-**[Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** · *Completed · Archived*
+**[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)** · *Active research*
 
-Browser-based computer vision and color science for cosmetic shade matching.
+On-device PDF/OCR digitization for administrative documents, focused on field-level uncertainty, evidence verification, and selective abstention when extracted information is unreliable.
 
-**[Multimodal Intent Inference](https://github.com/Thundercok/multimodal-intent-inference)** · *Completed · Archived*
+**[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)** · *Active exploration*
 
-GestureFlow: hands-free macOS interaction using Apple Vision hand tracking and deterministic gesture arbitration, with experimental desktop-context fusion.
+A deterministic neuro-symbolic toolkit for formal systems including I Ching, Tarot, and Lenormand, with structured state transitions, constraint checks, and canonical grounding.
 
-## In Progress
+**[Deterministic Local Assistant (RAT)](https://github.com/Thundercok/deterministic-local-assistant)** · *Active development*
 
-**[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)** · *Main focus · Manuscript preparation and submission*
+A local-first macOS assistant and document-intelligence toolkit with hybrid search, on-device language models, a desktop interface, headless CLI, deterministic verification, and optional MCP integration.
 
-Fine-tuning Qwen3-8B with MLX on Apple Silicon and testing whether intermediate reasoning steps causally affect final predictions. Includes counterfactual interventions, pre-registered analyses, and raw outputs.
+## Completed Projects
 
-**[Bounded Reasoning Harness](https://github.com/Thundercok/bounded-reasoning-harness)**
+**[Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** · *Completed*
 
-A controlled evaluation setup for small coding agents under fixed reasoning, tool-call, and runtime budgets, using deterministic verification.
+A privacy-preserving, browser-local beauty application for skin-tone analysis, virtual makeup try-on, color science, and cosmetic discovery.
 
-**[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)**
+**[Multimodal Intent Inference — GestureFlow](https://github.com/Thundercok/multimodal-intent-inference)** · *Completed*
 
-On-device PDF and OCR processing for administrative documents, with field-level uncertainty estimates, evidence checks, and abstention when information is unclear.
+A native macOS hands-free interaction prototype using Apple Vision hand tracking, deterministic gesture arbitration, and experimental desktop-context fusion.
 
-## Backlog
+## Backlog & Experiments
 
-**[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)**
+**[Generalist Gaming Agent](https://github.com/Thundercok/generalist-gaming-agent)** · *Paused*
 
-An exploratory exercise in deterministic grounding over formal symbolic systems.
+Research notes and archived experiments for offline browser-game agents, including competition analysis and prioritized architecture hypotheses.
 
-**[Kirkification OMDP](https://github.com/Thundercok/kirkification-omdp)**
+**[Kirkification OMDP](https://github.com/Thundercok/kirkification-omdp)** · *Exploratory*
 
-An exploratory study of meme-distorted face data and latent diffusion; not yet validated.
-
-**[Zero-Form Scheduling](https://github.com/Thundercok/zero-form-scheduling)**
-
-Group timetable composition, conflict detection, and iCalendar synchronization.
-
-**[Deterministic Local Assistant](https://github.com/Thundercok/deterministic-local-assistant)**
-
-A local-first macOS assistant with hybrid search, on-device document intelligence, a desktop interface, headless CLI, and optional MCP integration.
+An experimental pipeline studying whether controlled meme-derived facial distortions can affect morphology measurements in latent diffusion models. The proposed data-pollution mechanism remains a hypothesis, not an established finding.
 
 ---
 

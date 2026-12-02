@@ -20,10 +20,6 @@ A hybrid Dueling DDQN and Adaptive Large Neighborhood Search solver for the Vehi
 
 On-device PDF/OCR digitization for administrative documents, focused on field-level uncertainty, evidence verification, and selective abstention when extracted information is unreliable.
 
-**[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)** · *Active exploration*
-
-A deterministic neuro-symbolic toolkit for formal systems including I Ching, Tarot, and Lenormand, with structured state transitions, constraint checks, and canonical grounding.
-
 **[Deterministic Local Assistant (RAT)](https://github.com/Thundercok/deterministic-local-assistant)** · *Active development*
 
 A local-first macOS assistant and document-intelligence toolkit with hybrid search, on-device language models, a desktop interface, headless CLI, deterministic verification, and optional MCP integration.
@@ -39,6 +35,10 @@ A privacy-preserving, browser-local beauty application for skin-tone analysis, v
 A native macOS hands-free interaction prototype using Apple Vision hand tracking, deterministic gesture arbitration, and experimental desktop-context fusion.
 
 ## Backlog & Experiments
+
+**[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)** · *Exploratory*
+
+A deterministic neuro-symbolic toolkit for formal systems including I Ching, Tarot, and Lenormand, with structured state transitions, constraint checks, and canonical grounding
 
 **[Generalist Gaming Agent](https://github.com/Thundercok/generalist-gaming-agent)** · *Paused*
 

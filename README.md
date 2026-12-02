@@ -2,7 +2,13 @@
 
 Computer Science undergraduate at Ton Duc Thang University.
 
-I build research-oriented software across machine learning, reasoning systems, optimization, and local-first applications. I care about measurable results, reproducible experiments, deterministic verification, and clear boundaries between what a system demonstrates and what remains a hypothesis.
+I work on **machine learning and intelligent systems**, with an interest in how learning mechanisms enable systems to reason, make decisions, adapt, and improve. I want to contribute both new learning algorithms and capable systems built around them.
+
+My current research spans structured reasoning in language models, reinforcement-learning-guided optimization, reliable information extraction, and local-first intelligent applications. I value measurable results, reproducible experiments, careful baselines, and clear boundaries between demonstrated findings and open hypotheses.
+
+**Research direction:** Machine Learning · Learning & Intelligence  
+**Initial deep specialization:** Reinforcement Learning  
+**Broader interests:** learning mechanisms, reasoning, planning, representation learning, adaptive agents, and learning theory.
 
 [Portfolio](https://thundercok.github.io) · [GitHub](https://github.com/Thundercok)
 
@@ -38,7 +44,7 @@ A native macOS hands-free interaction prototype using Apple Vision hand tracking
 
 **[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)** · *Exploratory*
 
-A deterministic neuro-symbolic toolkit for formal systems including I Ching, Tarot, and Lenormand, with structured state transitions, constraint checks, and canonical grounding
+A deterministic neuro-symbolic toolkit for formal systems including I Ching, Tarot, and Lenormand, with structured state transitions, constraint checks, and canonical grounding.
 
 **[Generalist Gaming Agent](https://github.com/Thundercok/generalist-gaming-agent)** · *Paused*
 
@@ -50,6 +56,6 @@ An experimental pipeline studying whether controlled meme-derived facial distort
 
 ---
 
-Interested in research engineering, intelligent systems, and optimization.
+Interested in learning mechanisms, reasoning, reinforcement learning, and building adaptive intelligent systems.
 
 [Portfolio and contact](https://thundercok.github.io)

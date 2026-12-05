@@ -18,10 +18,6 @@ My current research spans structured reasoning in language models, reinforcement
 
 Studies whether language models causally use the intermediate steps they generate. Includes counterfactual interventions, controlled fine-tuning experiments, preregistered analyses, and reproducibility audits. 
 
-**[VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)** · *Development complete · Manuscript under review*
-
-A hybrid Dueling DDQN and Adaptive Large Neighborhood Search solver for the Vehicle Routing Problem with Time Windows, with graph-based guidance and MILP set partitioning. Evaluated on Solomon and Homberger benchmarks with reproducibility artifacts.
-
 **[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)** · *Active research*
 
 On-device PDF/OCR digitization for administrative documents, focused on field-level uncertainty, evidence verification, and selective abstention when extracted information is unreliable.
@@ -39,6 +35,11 @@ A privacy-preserving, browser-local beauty application for skin-tone analysis, v
 **[Multimodal Intent Inference — GestureFlow](https://github.com/Thundercok/multimodal-intent-inference)** · *Completed*
 
 A native macOS hands-free interaction prototype using Apple Vision hand tracking, deterministic gesture arbitration, and experimental desktop-context fusion.
+
+
+**[VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)** · *Development complete · Manuscript under review*
+
+A hybrid Dueling DDQN and Adaptive Large Neighborhood Search solver for the Vehicle Routing Problem with Time Windows, with graph-based guidance and MILP set partitioning. Evaluated on Solomon and Homberger benchmarks with reproducibility artifacts.
 
 ## Backlog & Experiments
 

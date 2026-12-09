@@ -2,61 +2,77 @@
 
 Computer Science undergraduate at Ton Duc Thang University.
 
-I work on **machine learning and intelligent systems**, with an interest in how learning mechanisms enable systems to reason, make decisions, adapt, and improve. I want to contribute both new learning algorithms and capable systems built around them.
+I work on **machine learning and intelligent systems**. The recurring question behind my projects is how systems learn to reason, make decisions, and recognize when their own outputs should not be trusted.
 
-My current research spans structured reasoning in language models, reinforcement-learning-guided optimization, reliable information extraction, and local-first intelligent applications. I value measurable results, reproducible experiments, careful baselines, and clear boundaries between demonstrated findings and open hypotheses.
+My work spans experimental language-model research, reinforcement-learning-guided optimization, document intelligence, and local-first software. I care about measurable results, reproducible experiments, honest baselines, and clear boundaries between demonstrated findings and open hypotheses.
 
 **Research direction:** Machine Learning · Learning & Intelligence  
 **Initial deep specialization:** Reinforcement Learning  
-**Broader interests:** learning mechanisms, reasoning, planning, representation learning, adaptive agents, and learning theory.
+**Broader interests:** reasoning, planning, representation learning, adaptive agents, and learning theory.
 
 [Portfolio](https://thundercok.github.io) · [GitHub](https://github.com/Thundercok)
 
-## Research & Engineering
+---
 
-**[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)** · *Development halted · Manuscript under review*
+## Research
 
-Studies whether language models causally use the intermediate steps they generate. Includes counterfactual interventions, controlled fine-tuning experiments, preregistered analyses, and reproducibility audits. 
+These projects investigate different parts of the same problem: how intelligent systems represent information, use it, and make decisions under constraints.
 
-**[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)** · *Active research*
+### [Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)
+*Counterfactual evaluation · Language-model reasoning · State-centric models*
 
-On-device PDF/OCR digitization for administrative documents, focused on field-level uncertainty, evidence verification, and selective abstention when extracted information is unreliable.
+Studies whether language models causally use the intermediate steps they generate. The work includes counterfactual interventions, controlled fine-tuning experiments, preregistered analyses, and replication attempts. The initial H1–H7 study has been submitted; the separate SLSC state-centric research has completed its first two phases, with GRPO planned as the next phase. Results are mixed: some effects replicate, others do not. The repository documents both.
 
-**[Deterministic Local Assistant (RAT)](https://github.com/Thundercok/deterministic-local-assistant)** · *Active development*
+### [Verified Document Intake](https://github.com/Thundercok/verified-document-intake)
+*On-device OCR · Selective prediction · Evidence verification*
 
-A local-first macOS assistant and document-intelligence toolkit with hybrid search, on-device language models, a desktop interface, headless CLI, deterministic verification, and optional MCP integration.
+A privacy-preserving document-intake library for extracting structured fields from PDFs and scans. It studies field-level uncertainty, cross-engine agreement, deterministic checks, and selective abstention. Real-document evaluations show why agreement and format checks alone cannot guarantee correctness; several tested versions failed preregistered criteria or missed coverage targets.
 
-## Completed Projects
+### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)
+*Deep reinforcement learning · ALNS · Operations research*
 
-**[Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** · *Completed*
+A hybrid Dueling DDQN and Adaptive Large Neighborhood Search solver with graph-based guidance and MILP set partitioning for the Vehicle Routing Problem with Time Windows. The revised evaluation uses equal wall-clock budgets. At the primary 300-second budget, the proposed configuration did not show a detectable fleet-size difference from the three comparators. Earlier fixed-iteration claims were withdrawn. The repository is archived; its manuscript and evidence records remain available.
 
-A privacy-preserving, browser-local beauty application for skin-tone analysis, virtual makeup try-on, color science, and cosmetic discovery.
+---
 
-**[Multimodal Intent Inference — GestureFlow](https://github.com/Thundercok/multimodal-intent-inference)** · *Completed*
+## Systems & Engineering
 
+### [Deterministic Local Assistant (RAT)](https://github.com/Thundercok/deterministic-local-assistant)
+*Local-first AI · Document intelligence · Agent orchestration*
+
+A local-first macOS assistant and document-intelligence toolkit with hybrid search, on-device language models, a desktop interface, headless CLI, deterministic verification, and optional MCP integration. The design emphasizes explicit trust boundaries and predictable behavior rather than treating model output as inherently reliable.
+
+### [Claude Terminal](https://github.com/Thundercok/claude-terminal)
+*Terminal workflows · CLI tooling*
+
+A focused terminal interface for working with Claude-related sessions and quota workflows.
+
+### [AIO Messenger CLI](https://github.com/Thundercok/aio-messenger-cli)
+*Messaging infrastructure · Terminal clients*
+
+A terminal-oriented messaging client and integration project built around Matrix/Synapse and related bridges.
+
+---
+
+## Other Projects
+
+**[Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** · *Completed*  
+A browser-local beauty application for skin-tone analysis, virtual makeup try-on, color science, and cosmetic discovery.
+
+**[Multimodal Intent Inference — GestureFlow](https://github.com/Thundercok/multimodal-intent-inference)** · *Completed prototype*  
 A native macOS hands-free interaction prototype using Apple Vision hand tracking, deterministic gesture arbitration, and experimental desktop-context fusion.
 
-
-**[VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)** · *Development complete · Manuscript under review*
-
-A hybrid Dueling DDQN and Adaptive Large Neighborhood Search solver for the Vehicle Routing Problem with Time Windows, with graph-based guidance and MILP set partitioning. Evaluated on Solomon and Homberger benchmarks with reproducibility artifacts.
-
-## Backlog & Experiments
-
-**[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)** · *Exploratory*
-
+**[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)** · *Exploratory*  
 A deterministic neuro-symbolic toolkit for formal systems including I Ching, Tarot, and Lenormand, with structured state transitions, constraint checks, and canonical grounding.
 
-**[Generalist Gaming Agent](https://github.com/Thundercok/generalist-gaming-agent)** · *Paused*
+**[Generalist Gaming Agent](https://github.com/Thundercok/generalist-gaming-agent)** · *Paused*  
+Research notes and archived experiments for offline browser-game agents.
 
-Research notes and archived experiments for offline browser-game agents, including competition analysis and prioritized architecture hypotheses.
-
-**[Kirkification OMDP](https://github.com/Thundercok/kirkification-omdp)** · *Exploratory*
-
+**[Kirkification OMDP](https://github.com/Thundercok/kirkification-omdp)** · *Exploratory*  
 An experimental pipeline studying whether controlled meme-derived facial distortions can affect morphology measurements in latent diffusion models. The proposed data-pollution mechanism remains a hypothesis, not an established finding.
 
 ---
 
-Interested in learning mechanisms, reasoning, reinforcement learning, and building adaptive intelligent systems.
+I am interested in learning mechanisms, reasoning, reinforcement learning, and building adaptive intelligent systems.
 
 [Portfolio and contact](https://thundercok.github.io)

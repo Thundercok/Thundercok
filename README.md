@@ -30,16 +30,6 @@ An experimental harness for the Google Research PLE benchmark. The active track 
 
 ## Research & engineering
 
-### [Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)
-*LLM reasoning · Counterfactual evaluation · State-centric models · RL*
-
-Two connected research tracks:
-
-- **Counterfactual step-dependence (H1–H7):** studies whether models causally use the intermediate reasoning steps they produce. The EACL 2027 SRW manuscript is frozen; a Knowledge-Based Systems manuscript has been submitted. Results vary across replications and numerical precision.
-- **State-centric reasoning (SLSC):** deterministic state verification, verifier-guided SFT, and GRPO/DAPO experiments on theory-of-mind conversations. Phases 1–3b are complete; broader generalization and OOD evaluation remain.
-
-The repository keeps preregistrations, audit records, negative results, and limitations alongside the positive findings.
-
 ### [Verified Document Intake](https://github.com/Thundercok/verified-document-intake)
 *Document AI · OCR · Selective prediction · Evidence verification*
 
@@ -54,7 +44,19 @@ A standalone toolkit for representing selected symbolic systems with explicit st
 
 ## Built, completed, archived, or backlogged
 
-### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer) · *Archived*
+
+### [Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)  *Archived*
+*LLM reasoning · Counterfactual evaluation · State-centric models · RL*
+
+Two connected research tracks:
+
+- **Counterfactual step-dependence (H1–H7):** studies whether models causally use the intermediate reasoning steps they produce. The EACL 2027 SRW manuscript is frozen; a Knowledge-Based Systems manuscript has been submitted. Results vary across replications and numerical precision.
+- **State-centric reasoning (SLSC):** deterministic state verification, verifier-guided SFT, and GRPO/DAPO experiments on theory-of-mind conversations. Phases 1–3b are complete; broader generalization and OOD evaluation remain.
+  
+The repository keeps preregistrations, audit records, negative results, and limitations alongside the positive findings.
+
+
+### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer) ·
 *Operations research · Vehicle routing · DRL · ALNS*
 
 A hybrid Dueling DDQN and Adaptive Large Neighborhood Search solver for the Vehicle Routing Problem with Time Windows, with graph-based guidance and MILP set partitioning. The revised equal-wall-clock evaluation did not establish a detectable fleet-size improvement over the comparators. Earlier fixed-iteration claims were withdrawn; the repository preserves the experiments and evidence.

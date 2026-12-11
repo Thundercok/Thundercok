@@ -1,8 +1,6 @@
 # Huy Huỳnh
 
-I practice Computer Black Magic.
-
-Computer Science student building local-first software, agent infrastructure, and research prototypes. I like systems that can be inspected, experiments that can be falsified, and documentation that says what actually happened — including when something did not work.
+I practice Computer Black Magic and write scriptures.
 
 [Portfolio](https://thundercok.github.io)
 

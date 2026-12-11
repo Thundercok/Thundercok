@@ -2,8 +2,7 @@
 
 I practice Computer Black Magic
 
-[Portfolio](https://thundercok.github.io) · [GitHub](https://github.com/Thundercok)
-
+### [Portfolio Website](https://thundercok.github.io)
 ---
 
 ## Research
@@ -38,9 +37,6 @@ My active local-first assistant and workbench. It spans a native macOS app, a tr
 *Agent evaluation · Benchmark infrastructure · Provider integration*
 
 An experimental harness for the Google Research PLE benchmark. Current work focuses on provider integration, reliable task execution, and evaluation fidelity; the repository does not claim competitive benchmark performance.
-
-### [Portfolio Website](https://thundercok.github.io)
-*Personal website · Project presentation*
 
 Actively maintained personal portfolio and project hub.
 

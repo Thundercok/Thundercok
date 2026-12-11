@@ -1,6 +1,6 @@
 # Huy Huỳnh
 
-I practice Machine Learning Black Magic
+I practice Computer Black Magic
 
 [Portfolio](https://thundercok.github.io) · [GitHub](https://github.com/Thundercok)
 

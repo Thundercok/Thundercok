@@ -9,7 +9,7 @@ I practice Computer Black Magic
 
 These projects investigate different parts of the same problem: how intelligent systems represent information, use it, and make decisions under constraints.
 
-### [Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)
+### [Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning *Completed*  
 *Counterfactual evaluation · Language-model reasoning · State-centric models*
 
 Studies whether language models causally use the intermediate steps they generate. The work includes counterfactual interventions, controlled fine-tuning experiments, preregistered analyses, and replication attempts. The initial H1–H7 study has been submitted; the separate SLSC state-centric research has completed its first two phases, with GRPO planned as the next phase. Results are mixed: some effects replicate, others do not. The repository documents both.
@@ -19,7 +19,7 @@ Studies whether language models causally use the intermediate steps they generat
 
 A privacy-preserving document-intake library for extracting structured fields from PDFs and scans. It studies field-level uncertainty, cross-engine agreement, deterministic checks, and selective abstention. Real-document evaluations show why agreement and format checks alone cannot guarantee correctness; several tested versions failed preregistered criteria or missed coverage targets.
 
-### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)
+### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer) *Completed*  
 *Deep reinforcement learning · ALNS · Operations research*
 
 A hybrid Dueling DDQN and Adaptive Large Neighborhood Search solver with graph-based guidance and MILP set partitioning for the Vehicle Routing Problem with Time Windows. The revised evaluation uses equal wall-clock budgets. At the primary 300-second budget, the proposed configuration did not show a detectable fleet-size difference from the three comparators. Earlier fixed-iteration claims were withdrawn. The repository is archived; its manuscript and evidence records remain available.

@@ -1,14 +1,6 @@
 # Huy Huỳnh
 
-Computer Science undergraduate at Ton Duc Thang University.
-
-I work on **machine learning and intelligent systems**. The recurring question behind my projects is how systems learn to reason, make decisions, and recognize when their own outputs should not be trusted.
-
-My work spans experimental language-model research, reinforcement-learning-guided optimization, document intelligence, and local-first software. I care about measurable results, reproducible experiments, honest baselines, and clear boundaries between demonstrated findings and open hypotheses.
-
-**Research direction:** Machine Learning · Learning & Intelligence  
-**Initial deep specialization:** Reinforcement Learning  
-**Broader interests:** reasoning, planning, representation learning, adaptive agents, and learning theory.
+I practice Machine Learning Black Magic
 
 [Portfolio](https://thundercok.github.io) · [GitHub](https://github.com/Thundercok)
 

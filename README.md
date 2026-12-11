@@ -37,20 +37,20 @@ A hybrid Dueling DDQN and Adaptive Large Neighborhood Search solver with graph-b
 
 ## Systems & Engineering
 
-### [Agent P / RAT](https://github.com/Thundercok/agent-p)
+### [Agent P](https://github.com/Thundercok/agent-p)
 *Local-first AI · Document intelligence · Agent orchestration*
 
-A local-first assistant and workbench spanning a native macOS app, a traditional terminal workspace, and a browser-based desk. It combines document search, provider adapters, multi-agent execution, isolated worktrees, verification, quota telemetry, and chat-health tools. The design emphasizes explicit trust boundaries and inspectable outcomes rather than treating model output as inherently reliable.
+My active local-first assistant and workbench. It spans a native macOS app, a traditional terminal workspace, and a browser-based desk. It combines document search, provider adapters, multi-agent execution, isolated worktrees, verification, quota telemetry, and chat-health tools. The design emphasizes explicit trust boundaries and inspectable outcomes rather than treating model output as inherently reliable.
 
 ### [Physical Engineering's Last Exam Harness](https://github.com/Thundercok/wip-agent-harness)
 *Agent evaluation · Benchmark infrastructure · Provider integration*
 
 An experimental harness for the Google Research PLE benchmark. Current work focuses on provider integration, reliable task execution, and evaluation fidelity; the repository does not claim competitive benchmark performance.
 
-### [Claude Terminal](https://github.com/Thundercok/claude-terminal)
-*Terminal workflows · CLI tooling*
+### [Portfolio Website](https://thundercok.github.io)
+*Personal website · Project presentation*
 
-A focused terminal interface for working with Claude-related sessions and quota workflows.
+Actively maintained personal portfolio and project hub.
 
 ### [AIO Messenger CLI](https://github.com/Thundercok/aio-messenger-cli)
 *Messaging infrastructure · Terminal clients*

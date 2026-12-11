@@ -37,10 +37,15 @@ A hybrid Dueling DDQN and Adaptive Large Neighborhood Search solver with graph-b
 
 ## Systems & Engineering
 
-### [Deterministic Local Assistant (RAT)](https://github.com/Thundercok/deterministic-local-assistant)
+### [Agent P / RAT](https://github.com/Thundercok/agent-p)
 *Local-first AI · Document intelligence · Agent orchestration*
 
-A local-first macOS assistant and document-intelligence toolkit with hybrid search, on-device language models, a desktop interface, headless CLI, deterministic verification, and optional MCP integration. The design emphasizes explicit trust boundaries and predictable behavior rather than treating model output as inherently reliable.
+A local-first assistant and workbench spanning a native macOS app, a traditional terminal workspace, and a browser-based desk. It combines document search, provider adapters, multi-agent execution, isolated worktrees, verification, quota telemetry, and chat-health tools. The design emphasizes explicit trust boundaries and inspectable outcomes rather than treating model output as inherently reliable.
+
+### [Physical Engineering's Last Exam Harness](https://github.com/Thundercok/wip-agent-harness)
+*Agent evaluation · Benchmark infrastructure · Provider integration*
+
+An experimental harness for the Google Research PLE benchmark. Current work focuses on provider integration, reliable task execution, and evaluation fidelity; the repository does not claim competitive benchmark performance.
 
 ### [Claude Terminal](https://github.com/Thundercok/claude-terminal)
 *Terminal workflows · CLI tooling*

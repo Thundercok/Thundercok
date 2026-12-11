@@ -26,13 +26,6 @@ An experimental harness for the Google Research PLE benchmark. The active track 
 
 **Current direction:** reliable provider integration, reproducible task execution, and evaluation fidelity. A working scaffold is not the same thing as a competitive benchmark result.
 
-### [TempoTec V1 Multitool](https://github.com/Thundercok/tempotec-v1-multitool)
-*Embedded Linux · Firmware reverse engineering · C · ESP32*
-
-Turning a TempoTec Variations V1 music player into a pocket research tool. I have obtained root access, backed up the device's NAND partitions, and built and flashed a replacement C music player.
-
-**Current direction:** establish the V1-to-ESP32-S3 link, build the external hardware, and bring up the radio-tool interface. The hardware expansion is not complete yet.
-
 ---
 
 ## Research & engineering
@@ -59,7 +52,7 @@ A standalone toolkit for representing selected symbolic systems with explicit st
 
 ---
 
-## Built, completed, or archived
+## Built, completed, archived, or backlogged
 
 ### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer) · *Archived*
 *Operations research · Vehicle routing · DRL · ALNS*
@@ -88,16 +81,12 @@ A small tool for tracking progress toward a deliberately designed GitHub contrib
 
 ---
 
-## Backlog / things I want to return to
+### [TempoTec V1 Multitool](https://github.com/Thundercok/tempotec-v1-multitool)
+*Embedded Linux · Firmware reverse engineering · C · ESP32*
 
-These are intentions, not claims that the work is already implemented.
+Turning a TempoTec Variations V1 music player into a pocket research tool. I have obtained root access, backed up the device's NAND partitions, and built and flashed a replacement C music player.
 
-- **Agent-P decomposition:** separate genuinely reusable orchestration and local-knowledge capabilities from the desktop product without splitting the codebase prematurely.
-- **Conversation health evaluator:** build a lightweight evaluator that can tell when a long LLM session is losing coherence, and help move to a fresh session without losing useful context.
-- **Attention-friendly reader:** prototype a reader that makes long-form material easier to stay with, rather than merely summarizing everything into disconnected snippets.
-- **TempoTec hardware expansion:** finish the ESP32-S3 coprocessor, transport, and radio-facing UI.
-- **SLSC generalization:** run the planned Phase 4 OOD and cross-benchmark stress tests.
-- **PLE evaluation:** keep improving provider reliability and benchmark fidelity before making performance claims.
+The hardware expansion is not complete yet. but i will occasionally come back to work on it for my own gains, don't expect much.
 
 ---
 

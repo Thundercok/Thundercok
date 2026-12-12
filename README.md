@@ -83,12 +83,7 @@ A macOS prototype exploring hand-tracking gestures and desktop-context fusion fo
 ### [AIO Messenger CLI](https://github.com/Thundercok/aio-messenger-cli)
 *Terminal applications · Matrix · Messaging bridges*
 
-A terminal-first messaging client built around a local Matrix/Synapse environment and a Meta bridge.
-
-### [Commit Cat](https://github.com/Thundercok/commit-cat)
-*Python · Git tooling*
-
-A small tool for tracking progress toward a deliberately designed GitHub contribution-graph pattern using real, meaningful commits — never generated activity.
+A terminal-first messaging client built around a local Matrix/Synapse environment and bridges.
 
 ---
 

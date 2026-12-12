@@ -19,6 +19,11 @@ A personal AI assistant and workbench, evolved from the project formerly called 
 
 **Current direction:** make the boundaries between the assistant, orchestration core, and local knowledge tools cleaner; improve local-first routing and health reporting; decide what deserves to become an independent package.
 
+### [Page Finder](https://github.com/Thundercok/page-finder)
+*Python · PDF retrieval · Information access*
+
+A lightweight Python package for finding where a PDF discusses an idea. Combines exact lexical page search with question-to-page ranking, including optional model-assisted keyword expansion for cross-language queries. Built as a standalone retrieval component, not an OCR or question-answering system.
+
 ### [Physical Engineering's Last Exam — Harness](https://github.com/Thundercok/wip-agent-harness)
 *Agent evaluation · Benchmark infrastructure · Provider integration*
 

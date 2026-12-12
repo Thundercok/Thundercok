@@ -11,13 +11,15 @@ I practice Computer Black Magic and write scriptures.
 ### [Agent-P](https://github.com/Thundercok/agent-p)
 *Local-first assistant · Agent orchestration · Developer tooling*
 
-A personal AI assistant and workbench, evolved from the project formerly called RAT. It brings together a native macOS app, a terminal workspace, and a browser-based desk.
+A local-first AI assistant and workbench, evolved from the project formerly called RAT. It is built as three coordinated layers:
 
-- Multi-agent execution in isolated Git worktrees, with verification and inspectable diffs.
-- Local document search and Q&A, translation, notes, and study tools.
-- Provider adapters, quota and runtime telemetry, CLI, and MCP integration.
+- **Agent-P Desk (v1.0.0)** — a React 19 / TypeScript / Express browser workbench for multi-agent coding races, verified diffs, guarded undo, execution traces, and modular document, notes, En–Vi translation, and quiz tools.
+- **Python orchestrator (`agent_p_core`)** — runs agents in isolated Git worktrees, coordinates parallel attempts, verifies results, and tracks provider quotas and runtime vitals. It also works as an interactive terminal shell.
+- **Native macOS app and CLI** — a PyQt6 / Qt Quick assistant with global hotkeys, local hybrid document search, MLX/Ollama Q&A, offline translation, and an MCP server.
 
-**Current direction:** make the boundaries between the assistant, orchestration core, and local knowledge tools cleaner; improve local-first routing and health reporting; decide what deserves to become an independent package.
+The system is local-first, with cloud model routes available when configured. Its `p job` command can run long-lived shell commands detached from the chat; jobs continue if Agent-P closes and report their results when it opens again.
+
+**Current focus:** tighten the boundaries between the desk, orchestration core, and local knowledge tools while improving routing, health reporting, and reliable execution.
 
 ### [Page Finder](https://github.com/Thundercok/page-finder)
 *Python · PDF retrieval · Information access*

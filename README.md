@@ -57,7 +57,7 @@ Research into LLM reasoning as explicit, verifiable state transitions (SLSC / SC
 ## Built, completed, archived, or backlogged
 
 
-### [Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)  *Archived*
+### [Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning) · *Archived*
 *LLM reasoning · Counterfactual evaluation*
 
 A research project studying whether models causally use the intermediate reasoning steps they produce (H1–H7). The EACL 2027 SRW manuscript is frozen; a Knowledge-Based Systems manuscript has been submitted. Results vary across replications and numerical precision.
@@ -65,7 +65,7 @@ A research project studying whether models causally use the intermediate reasoni
 The repository keeps preregistrations, audit records, negative results, and limitations alongside the positive findings.
 
 
-### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer) ·
+### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer) · *Archived*
 *Operations research · Vehicle routing · DRL · ALNS*
 
 A hybrid Dueling DDQN and Adaptive Large Neighborhood Search solver for the Vehicle Routing Problem with Time Windows, with graph-based guidance and MILP set partitioning. The revised equal-wall-clock evaluation did not establish a detectable fleet-size improvement over the comparators. Earlier fixed-iteration claims were withdrawn; the repository preserves the experiments and evidence.

@@ -38,7 +38,7 @@ An experimental harness for the Google Research PLE benchmark. The active track 
 ### [Verified Document Intake](https://github.com/Thundercok/verified-document-intake)
 *Document AI · OCR · Selective prediction · Evidence verification*
 
-An on-device document-intake project focused on field-level uncertainty, provenance, cross-engine verification, and knowing when to abstain. Real-document evaluations have exposed substantial reliability gaps; this is research software, not a certified production system.
+A local research workbench for selectively verifying Vietnamese administrative documents. It combines deterministic field-level checks with corpus exploration and OCR/gate audit reporting to examine when extracted values should be accepted or rejected. Real-scan evaluations have exposed reliability and coverage gaps; this is research software, not an end-to-end OCR pipeline or a production document-processing service.
 
 ### [Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)
 *Neuro-symbolic systems · Deterministic computation · MCP*

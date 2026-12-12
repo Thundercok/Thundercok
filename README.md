@@ -45,19 +45,21 @@ An on-device document-intake project focused on field-level uncertainty, provena
 
 A standalone toolkit for representing selected symbolic systems with explicit state transitions, structural constraints, and canonical grounding. The implemented scope includes I Ching, Tarot, and Lenormand; additional systems remain planned.
 
+### [State-Centric Reasoning](https://github.com/Thundercok/state-centric-reasoning)
+*LLM reasoning · Explicit state transitions · Verifier-guided training*
+
+Research into LLM reasoning as explicit, verifiable state transitions (SLSC / SCCR). Explores deterministic state checking and verifier-guided training, with experiments on theory-of-mind tasks. The repository preserves the research brief, roadmap, and experimental record; broader generalization remains an open question.
+
 ---
 
 ## Built, completed, archived, or backlogged
 
 
 ### [Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)  *Archived*
-*LLM reasoning · Counterfactual evaluation · State-centric models · RL*
+*LLM reasoning · Counterfactual evaluation*
 
-Two connected research tracks:
+A research project studying whether models causally use the intermediate reasoning steps they produce (H1–H7). The EACL 2027 SRW manuscript is frozen; a Knowledge-Based Systems manuscript has been submitted. Results vary across replications and numerical precision.
 
-- **Counterfactual step-dependence (H1–H7):** studies whether models causally use the intermediate reasoning steps they produce. The EACL 2027 SRW manuscript is frozen; a Knowledge-Based Systems manuscript has been submitted. Results vary across replications and numerical precision.
-- **State-centric reasoning (SLSC):** deterministic state verification, verifier-guided SFT, and GRPO/DAPO experiments on theory-of-mind conversations. Phases 1–3b are complete; broader generalization and OOD evaluation remain.
-  
 The repository keeps preregistrations, audit records, negative results, and limitations alongside the positive findings.
 
 

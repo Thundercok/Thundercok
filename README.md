@@ -1,5 +1,3 @@
----
-
 ## Building
 
 ### [RAT — Recursive Agentic Tasking](https://github.com/Thundercok/recursive-agentic-tasking)

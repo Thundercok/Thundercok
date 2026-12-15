@@ -1,7 +1,3 @@
-# Huy Huỳnh
-
-I build software, experiment with AI systems, and study how reliable tools are made.
-
 [Portfolio](https://thundercok.github.io)
 
 ---

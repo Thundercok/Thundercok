@@ -1,7 +1,3 @@
-
-I partake in computer black magic
-[Portfolio and contact](https://thundercok.github.io)
-
 ---
 
 ## Building

@@ -56,14 +56,12 @@ Research into LLM reasoning as explicit, verifiable state transitions (SLSC / SC
 
 ## Built, completed, archived, or backlogged
 
-
 ### [Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning) · *Archived*
 *LLM reasoning · Counterfactual evaluation*
 
 A research project studying whether models causally use the intermediate reasoning steps they produce (H1–H7). The EACL 2027 SRW manuscript is frozen; a Knowledge-Based Systems manuscript has been submitted. Results vary across replications and numerical precision.
 
 The repository keeps preregistrations, audit records, negative results, and limitations alongside the positive findings.
-
 
 ### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer) · *Archived*
 *Operations research · Vehicle routing · DRL · ALNS*
@@ -81,11 +79,11 @@ A privacy-first browser application for skin-tone analysis, virtual makeup try-o
 A macOS prototype exploring hand-tracking gestures and desktop-context fusion for hands-free interaction.
 
 ### [AIO Messenger CLI](https://github.com/Thundercok/aio-messenger-cli)
-*Terminal applications · Matrix · Messaging bridges*
+*Terminal applications · Direct Messenger connector · Rust · Matrix*
 
-A terminal-first messaging client built around a local Matrix/Synapse environment and bridges.
+A keyboard-driven terminal messaging client. Its new direct mode connects the TUI to a standalone Messenger connector over a local JSON-lines protocol, without Matrix or Synapse. Group chats support conversation listing, paged history, live messages, and text sending; end-to-end encrypted 1:1 chats remain read-only through the web gateway. The legacy Matrix-based path is retained.
 
----
+**Current focus:** validate the connector against a real Messenger account and measure reliability; current testing has been offline only.
 
 ### [TempoTec V1 Multitool](https://github.com/Thundercok/tempotec-v1-multitool)
 *Embedded Linux · Firmware reverse engineering · C · ESP32*

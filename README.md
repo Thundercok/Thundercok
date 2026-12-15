@@ -1,4 +1,6 @@
-[Portfolio](https://thundercok.github.io)
+
+I partake in computer black magic
+[Portfolio and contact](https://thundercok.github.io)
 
 ---
 
@@ -52,7 +54,3 @@ A macOS hands-free interaction prototype using hand tracking, gesture recognitio
 Firmware research and software development for a Linux-based music player, including a replacement native C music player and plans for on-device system tools.
 
 ---
-
-I am interested in learning mechanisms, reasoning, reinforcement learning, local-first systems, and reliable AI tools.
-
-[Portfolio and contact](https://thundercok.github.io)

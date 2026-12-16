@@ -6,9 +6,6 @@ A local-first agent harness that routes tasks to coding agents, runs them in iso
 ### [Agent-P](https://github.com/Thundercok/agent-p)
 A native macOS AI assistant focused on local knowledge search, document Q&A, offline translation, and desktop workflows. A PDF search engine and reader that finds relevant pages from natural-language, with optional AI-assisted keyword expansion.
 
-### [Physical Engineering's Last Exam — Harness](https://github.com/Thundercok/wip-agent-harness)
-An experimental harness for the Google Research PLE benchmark. Current work focuses on provider integration and reproducible evaluation; older competition and SWE experiments remain archived in the repository.
-
 ### [AIO Messenger CLI](https://github.com/Thundercok/aio-messenger-cli)
 A terminal messaging client exploring a direct Messenger connector alongside its legacy Matrix path. Direct mode currently supports group-chat listing, history, live messages, and text sending; real-account validation remains outstanding.
 
@@ -43,5 +40,8 @@ A macOS hands-free interaction prototype using hand tracking, gesture recognitio
 
 ### [TempoTec V1 Pocket Linux Lab](https://github.com/Thundercok/tempotec-v1-multitool) · *Prototype*
 Firmware research and software development for a Linux-based music player, including a replacement native C music player and plans for on-device system tools.
+
+### [Physical Engineering's Last Exam — Harness](https://github.com/Thundercok/wip-agent-harness) · *Frozen*
+An experimental harness for the Google Research PLE benchmark. Current work focuses on provider integration and reproducible evaluation; older competition and SWE experiments remain archived in the repository.
 
 ---

@@ -35,7 +35,7 @@ Research into language-model reasoning as explicit state transitions that can be
 ### [Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning) · *Frozen*
 Studies whether language models actually use the intermediate steps they produce. The repository preserves experiments, mixed results, and research manuscripts.
 
-### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer) *Frozen*
+### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer) · *Frozen*
 A hybrid reinforcement-learning and large-neighborhood-search solver for vehicle routing with time windows. The repository includes the evaluation evidence and manuscript; equal-time experiments did not establish a fleet-size advantage.
 
 ### [Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant) · *Completed*
@@ -44,7 +44,7 @@ A browser-based beauty analysis and virtual makeup app. Image processing runs lo
 ### [GestureFlow](https://github.com/Thundercok/multimodal-intent-inference) · *Prototype*
 A macOS hands-free interaction prototype using hand tracking, gesture recognition, and optional desktop context.
 
-### [TempoTec V1 Pocket Linux Lab](https://github.com/Thundercok/tempotec-v1-multitool)
+### [TempoTec V1 Pocket Linux Lab](https://github.com/Thundercok/tempotec-v1-multitool) · *Prototype*
 Firmware research and software development for a Linux-based music player, including a replacement native C music player and plans for on-device system tools.
 
 ---

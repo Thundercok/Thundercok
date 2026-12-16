@@ -27,7 +27,7 @@ Research into language-model reasoning as explicit state transitions that can be
 Studies whether language models actually use the intermediate steps they produce. The repository preserves experiments, mixed results, and research manuscripts.
 
 ### [Verified Document Intake](https://github.com/Thundercok/verified-document-intake)  · *Frozen*
-A research workbench for checking extracted fields in Vietnamese administrative documents, with explicit accept/abstain decisions and audit tools. It is not a production OCR pipeline. I don't know what I will use this for, so I will bench it for now.
+A research workbench for checking extracted fields in Vietnamese administrative documents, with explicit accept/abstain decisions and audit tools. It is a frozen research project, not a production OCR pipeline.
 
 ### [VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer) · *Frozen*
 A hybrid reinforcement-learning and large-neighborhood-search solver for vehicle routing with time windows. The repository includes the evaluation evidence and manuscript; equal-time experiments did not establish a fleet-size advantage.

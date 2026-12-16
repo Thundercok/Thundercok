@@ -4,7 +4,7 @@
 A local-first agent harness that routes tasks to coding agents, runs them in isolated worktrees, verifies their output, and can delegate subtasks. Includes a terminal shell and a lightweight web desk.
 
 ### [Agent-P](https://github.com/Thundercok/agent-p)
-A native macOS AI assistant focused on local knowledge search, document Q&A, offline translation, and desktop workflows. A PDF search engine and reader that finds relevant pages from natural-language, with optional AI-assisted keyword expansion.
+A local-first document intelligence workbench centered on a browser-based PDF reader, with natural-language page search, grounded explanations, and on-device language models. It is designed for working through large documents without API keys or cloud inference.
 
 ### [AIO Messenger CLI](https://github.com/Thundercok/aio-messenger-cli)
 A keyboard-driven terminal messaging client centered on a direct Facebook Messenger connector, with its earlier Matrix integration retained as a separate legacy path. Real-account sign-in, group listing, and group names are confirmed; most message operations still need real-account validation.

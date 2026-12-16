@@ -42,6 +42,6 @@ A research workbench for checking extracted fields in Vietnamese administrative 
 A hybrid reinforcement-learning and large-neighborhood-search solver for vehicle routing with time windows. The repository includes the evaluation evidence and manuscript; equal-time experiments did not establish a fleet-size advantage.
 
 ### [Physical Engineering's Last Exam — Harness](https://github.com/Thundercok/wip-agent-harness) · *Frozen*
-An experimental harness for the Google Research PLE benchmark. Current work focuses on provider integration and reproducible evaluation; older competition and SWE experiments remain archived in the repository.
+A frozen research workspace preserving an experimental harness for the Google Research PLE benchmark, earlier SWE harness experiments, and competition research notes. It records provider-integration and evaluation work without presenting the scaffold as a completed or competitive submission.
 
 ---

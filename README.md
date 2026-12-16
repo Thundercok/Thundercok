@@ -7,7 +7,7 @@ A local-first agent harness that routes tasks to coding agents, runs them in iso
 A native macOS AI assistant focused on local knowledge search, document Q&A, offline translation, and desktop workflows. A PDF search engine and reader that finds relevant pages from natural-language, with optional AI-assisted keyword expansion.
 
 ### [AIO Messenger CLI](https://github.com/Thundercok/aio-messenger-cli)
-A terminal messaging client exploring a direct Messenger connector alongside its legacy Matrix path. Direct mode currently supports group-chat listing, history, live messages, and text sending; real-account validation remains outstanding.
+A keyboard-driven terminal messaging client centered on a direct Facebook Messenger connector, with its earlier Matrix integration retained as a separate legacy path. Real-account sign-in, group listing, and group names are confirmed; most message operations still need real-account validation.
 
 ---
 

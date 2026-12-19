@@ -3,7 +3,6 @@ Portfolio: [thundercok.github.io](https://thundercok.github.io)
 ## Building
 
 - **[RAT — Recursive Agentic Tasking](https://github.com/Thundercok/recursive-agentic-tasking-harness)** — Local-first recursive agent harness with bandit routing, task delegation, isolated Git worktrees, verification, and terminal/web interfaces.
-- **[Agent-P](https://github.com/Thundercok/agent-p)** — Browser-based PDF reader with in-browser semantic retrieval and grounded explanations; no API keys or cloud inference.
 - **[AIO Messenger CLI](https://github.com/Thundercok/aio-messenger-cli)** — Keyboard-driven terminal client focused on Facebook Messenger, with a separate direct connector and a legacy Matrix path.
 - **[TempoTec V1 Pocket Linux Lab](https://github.com/Thundercok/tempotec-v1-multitool)** — Firmware research, system tools, and a native C music player for the TempoTec V1.
 
@@ -16,4 +15,5 @@ Portfolio: [thundercok.github.io](https://thundercok.github.io)
 
 ## Demos
 
+- **[Agent-P](https://github.com/Thundercok/agent-p)** · *Completed, v1.0.0* — Browser-based PDF reader with hybrid local retrieval, page-grounded explanations, and optional in-browser generation.
 - **[GlowUp — Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** — Browser-local skin analysis and lipstick/blush try-on using colour-science methods.

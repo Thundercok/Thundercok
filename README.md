@@ -11,7 +11,7 @@ Portfolio: [thundercok.github.io](https://thundercok.github.io)
 - **[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)** · *Frozen; H1–H7* — Counterfactual step-dependence research; EACL 2027 SRW manuscript frozen and Knowledge-Based Systems manuscript submitted. Results are mixed and precision-sensitive; SLSC moved to a separate repository.
 - **[VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)** · *Archived; manuscript in review* — DDQN, ALNS, and HiGHS for vehicle routing with time windows; equal-wall-clock evaluation on 74 instances found no detectable fleet-size difference at the 300-second budget.
 - **[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)** — Deterministic symbolic engines for I Ching, Tarot, and Lenormand, with structured outputs and an MCP server.
-- **[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)** · *Research paused; workbench retained* — Local workbench for selective verification of Vietnamese administrative-document fields. Its real-scan audit did not meet the pre-registered certification threshold.
+- **[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)** · *Research frozen; workbench retained* — Local workbench for selective verification of Vietnamese administrative-document fields. Its real-scan audit did not meet the pre-registered certification threshold.
 
 ## Demos
 

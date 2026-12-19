@@ -1,6 +1,6 @@
 ## Building
 
-- **[RAT — Recursive Agentic Tasking](https://github.com/Thundercok/recursive-agentic-tasking)** — Local-first recursive agent harness with task routing, isolated worktrees, verification, and terminal/web interfaces.
+- **[RAT — Recursive Agentic Tasking](https://github.com/Thundercok/rat-harness)** — Local-first recursive agent harness with task routing, isolated worktrees, verification, and terminal/web interfaces.
 - **[Agent-P](https://github.com/Thundercok/agent-p)** — Browser-based PDF workbench with local models, semantic page retrieval, and grounded document explanations.
 - **[AIO Messenger CLI](https://github.com/Thundercok/aio-messenger-cli)** — Keyboard-driven terminal client for Facebook Messenger; real-account coverage is still being validated.
 

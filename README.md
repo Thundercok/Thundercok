@@ -10,7 +10,7 @@
 - **[State-Centric Reasoning](https://github.com/Thundercok/state-centric-reasoning)** — Language-model reasoning represented as explicit, checkable state transitions.
 - **[Archetype Symbolic Reasoning](https://github.com/Thundercok/archetype-symbolic-reasoning)** — Deterministic symbolic operations for I Ching, Tarot, and Lenormand.
 - **[Structured Multi-Step Reasoning](https://github.com/Thundercok/structured-multi-step-reasoning)** · *Frozen* — Experiments on whether language models use the intermediate steps they generate.
-- **[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)** · *Frozen* — Auditable extraction and verification of fields in Vietnamese administrative documents.
+- **[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)** · *Research frozen; workbench retained* — Local workbench and audit records for selective verification of Vietnamese administrative documents.
 
 ## Experiments
 

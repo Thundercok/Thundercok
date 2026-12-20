@@ -16,5 +16,5 @@ Portfolio: [thundercok.github.io](https://thundercok.github.io)
 
 ## Completed
 
-- **[Agent-P](https://github.com/Thundercok/agent-p)** · *Completed, v1.0.0* — Browser-based PDF reader with hybrid local retrieval, page-grounded explanations, and optional in-browser generation.
-- **[GlowUp — Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** — Browser-local skin analysis and virtual makeup using computer vision and colour-science methods.
+- **[Agent-P](https://github.com/Thundercok/agent-p)** · *Completed* — Browser-based PDF reader with hybrid local retrieval, page-grounded explanations, and optional in-browser generation.
+- **[GlowUp — Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** · *Completed*  — Browser-local skin analysis and virtual makeup using computer vision and colour-science methods.

@@ -12,7 +12,7 @@ Portfolio: [thundercok.github.io](https://thundercok.github.io)
 - **[VRPTW Neural Hybrid Optimizer](https://github.com/Thundercok/vrptw-neural-hybrid-optimizer)** · *Archived; manuscript in review* — DDQN, ALNS, and HiGHS for vehicle routing with time windows; equal-wall-clock evaluation on 74 instances found no detectable fleet-size difference at the 300-second budget.
 - **[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)** · *Research frozen; workbench retained* — Local workbench for selective verification of Vietnamese administrative-document fields. Its real-scan audit did not meet the pre-registered certification threshold.
 
-## Demos
+## Completed
 
 - **[Agent-P](https://github.com/Thundercok/agent-p)** · *Completed, v1.0.0* — Browser-based PDF reader with hybrid local retrieval, page-grounded explanations, and optional in-browser generation.
 - **[GlowUp — Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** — Browser-local skin analysis and lipstick/blush try-on using colour-science methods.

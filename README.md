@@ -2,13 +2,19 @@ Portfolio: [thundercok.github.io](https://thundercok.github.io)
 
 ## Software & Tools
 
-These projects are usable; ongoing changes are iterative improvements and personal workflow refinements, not prerequisites for basic use.
+Each line says how far it has been checked: *works locally* (its tests pass on a computer), *on one device* (run on the author's hardware), or *in progress*.
 
-- **[RAT — Recursive Agentic Tasking](https://github.com/Thundercok/recursive-agentic-tasking-harness)** — Local-first agent harness with recursive task decomposition, token-aware routing and context control, isolated Git worktrees, verification, and terminal/Web Desk interfaces.
-- **[Agent-P](https://github.com/Thundercok/agent-p)** — Browser-based PDF reader with hybrid local retrieval, page-grounded explanations, and optional in-browser generation.
-- **[TempoTec V1 Pocket Linux Lab](https://github.com/Thundercok/tempotec-v1-multitool)** — Firmware research, system tools, and a native C music player for the TempoTec V1.
-- **[AIO Messenger CLI](https://github.com/Thundercok/aio-messenger-cli)** — Keyboard-driven terminal client focused on Facebook Messenger, with a separate direct connector and a legacy Matrix path.
-- **[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)** — Usable local workbench for selective verification of Vietnamese administrative-document fields. Its research validation is frozen; the real-scan audit did not meet the pre-registered certification threshold.
+- **[RAT — Recursive Agentic Tasking](https://github.com/Thundercok/recursive-agentic-tasking-harness)** · *works locally* — Local-first harness that sends prompts to agent CLIs (Claude Code, Antigravity, Ollama) by fixed rules, with a Thompson-sampling bandit learning in shadow mode. One-shot runs and races work in throwaway Git worktrees; a rule-based verifier checks agents' claims against their logs and diffs. Terminal shell and Web Desk.
+- **[Agent-P](https://github.com/Thundercok/agent-p)** · *works locally* — PDF reader in the browser: local lexical search plus a 2.2 MB static-embedding index, page-grounded explanations, optional in-browser generation. OCR and the optional models download on first use.
+- **[TempoTec V1 Multitool](https://github.com/Thundercok/tempotec-v1-multitool)** · *alpha, on one device* — Native C music player and pocket Linux toolkit that replaces the stock system of the TempoTec Variations V1. Several features are tested on a computer only; the README lists which.
+- **[Discreet Messenger](https://github.com/Thundercok/discrete-messenger)** · *in progress* — Local-first Facebook Messenger client: Rust TUI and a 127.0.0.1 web UI. Encrypted chats are implemented and unit-tested; real-account verification is in progress. Successor of [AIO Messenger CLI](https://github.com/Thundercok/aio-messenger-cli).
+- **[Verified Document Intake](https://github.com/Thundercok/verified-document-intake)** · *works locally, research frozen* — Workbench for selective verification of Vietnamese administrative-document fields. The pre-registered real-scan audit certified 3 of 12 batches against the portal listing (7 of 12 after reviewer adjudication), short of the certification threshold.
+
+## Experiments
+
+- **[tool-lm](https://github.com/Thundercok/tool-lm)** · *simulation only* — Small from-scratch decoder-only Transformer (1M–12M parameters) that turns short requests into one strict JSON routing decision for RAT and Agent-P, with abstention, plus a learn-from-corrections loop driven by simulated correctors. The loop has no published result yet: its raw runs are not in the repo and its evaluation split is not out-of-distribution.
+- **[Embodied Cross-Modal Perception](https://github.com/Thundercok/embodied-crossmodal-perception)** · *v0.1, reference core* — Pure-Python alert arbitration and time-to-collision maths for a chest-mounted assistive-perception app. No Android code or model calls yet.
+- **[Kirkification OMDP](https://github.com/Thundercok/kirkification-omdp)** · *not yet run* — Exploratory pipeline that tests whether meme-derived facial distortions with neutral captions shift a latent diffusion model when they enter its training data. Not run end to end yet; no result is claimed.
 
 ## Research Archive
 
@@ -16,4 +22,4 @@ These projects are usable; ongoing changes are iterative improvements and person
 
 ## Completed
 
-- **[GlowUp — Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** — Browser-local skin analysis and virtual makeup using computer vision and colour-science methods.
+- **[GlowUp — Beauty AI Consultant](https://github.com/Thundercok/beauty-ai-consultant)** — Skin analysis and virtual makeup that run in the browser (photos are not uploaded), using computer vision and colour science. The PlanckPhys white-balance study in the repo is a draft and has not been validated on real captures.

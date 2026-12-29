@@ -12,8 +12,8 @@ Each line says how far it has been checked: *works locally* (its tests pass on a
 
 ## Experiments
 
-- **[tool-lm](https://github.com/Thundercok/tool-lm)** · *simulation only* — Small from-scratch decoder-only Transformer (1M–12M parameters) that turns short requests into one strict JSON routing decision for RAT and Agent-P, with abstention, plus a learn-from-corrections loop driven by simulated correctors. The loop has no published result yet: no loop runs are committed. Its held-out split uses templates and word pools that neither training nor the work stream uses.
-- **[Embodied Cross-Modal Perception](https://github.com/Thundercok/embodied-crossmodal-perception)** · *v0.1, reference core* — Pure-Python alert arbitration and time-to-collision maths for a chest-mounted assistive-perception app. No Android code or model calls yet.
+- **[local-lm-maker](https://github.com/Thundercok/local-lm-maker)** (formerly tool-lm) · *in progress* — A way to make a small private model (about 2.5 M parameters, trained on a CPU) for one narrow job, with training examples written by a local teacher model. On a small synthetic routing test it improved exact match from 75.0% to 87.5% (80 items); it does not yet hold on real prompts (25.0% on 128 logged prompts), and its "human" labels were written by an AI agent following fixed rules.
+- **[Embodied Cross-Modal Perception](https://github.com/Thundercok/embodied-crossmodal-perception)** · *v0.3, desktop prototype* — Python reference core (alert arbitration, time-to-collision maths) for a chest-mounted assistive-perception app, plus a local FastAPI studio that runs on-device vision models (YOLO11n, Depth-Anything-V2-Small, MediaPipe) on a laptop; model weights are not in the repo. No Android code yet (`android/` holds a README only).
 - **[Kirkification OMDP](https://github.com/Thundercok/kirkification-omdp)** · *not yet run* — Exploratory pipeline that tests whether meme-derived facial distortions with neutral captions shift a latent diffusion model when they enter its training data. Not run end to end yet; no result is claimed.
 
 ## Research Archive
